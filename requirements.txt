@@ -1,0 +1,25 @@
+# Core Data Handling
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+jupyter
+
+# Machine Learning & Forecasting
+scikit-learn
+statsmodels
+prophet
+# tensorflow  # Uncomment later if using LSTM
+
+# Dashboard
+streamlit
+pydeck
+
+# Geospatial (for maps)
+geopandas
+
+# Other utilities
+python-dotenv
